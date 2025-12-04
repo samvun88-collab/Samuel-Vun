@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STREETWEAR_2026 // THE GUILD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&display=swap');
+      
+      body {
+        font-family: 'IM Fell English', serif;
+        background-color: #0c0a09; /* stone-950 */
+        color: #d6cba1; /* parchment */
+        overflow-x: hidden;
+      }
+      
+      h1, h2, h3, h4, .font-gothic {
+        font-family: 'UnifrakturMaguntia', cursive;
+        letter-spacing: 0.05em;
+      }
+
+      /* Vignette Effect */
+      .vignette {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: radial-gradient(circle, rgba(0,0,0,0) 50%, rgba(0,0,0,0.8) 100%);
+        pointer-events: none;
+        z-index: 40;
+      }
+
+      /* Custom Scrollbar - Brass & Stone */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1c1917; 
+        border-left: 1px solid #44403c;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #78350f; /* amber-900 */
+        border: 1px solid #d4af37; /* gold */
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #92400e; 
+      }
+
+      ::selection {
+        background: #7f1d1d;
+        color: #d4af37;
+      }
+      
+      .text-gold {
+        color: #d4af37;
+      }
+      
+      .border-gold {
+        border-color: #d4af37;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div class="vignette"></div>
+    <div id="root"></div>
+  </body>
+</html>
